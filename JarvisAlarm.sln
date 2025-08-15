@@ -1,0 +1,36 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JarvisAlarm.API", "JarvisAlarm.API\JarvisAlarm.API.csproj", "{C82CC0C2-7AA5-4A2E-AEB8-EACF162A3122}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JarvisAlarm.Data", "JarvisAlarm.Data\JarvisAlarm.Data.csproj", "{735615D2-2A08-4B20-86A2-5B4716AB1E99}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JarvisAlarm.Business", "JarvisAlarm.Business\JarvisAlarm.Business.csproj", "{58DEB48B-0228-429B-BB2D-11CE593BB9D8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C82CC0C2-7AA5-4A2E-AEB8-EACF162A3122}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C82CC0C2-7AA5-4A2E-AEB8-EACF162A3122}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C82CC0C2-7AA5-4A2E-AEB8-EACF162A3122}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C82CC0C2-7AA5-4A2E-AEB8-EACF162A3122}.Release|Any CPU.Build.0 = Release|Any CPU
+		{735615D2-2A08-4B20-86A2-5B4716AB1E99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{735615D2-2A08-4B20-86A2-5B4716AB1E99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{735615D2-2A08-4B20-86A2-5B4716AB1E99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{735615D2-2A08-4B20-86A2-5B4716AB1E99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{58DEB48B-0228-429B-BB2D-11CE593BB9D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58DEB48B-0228-429B-BB2D-11CE593BB9D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58DEB48B-0228-429B-BB2D-11CE593BB9D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58DEB48B-0228-429B-BB2D-11CE593BB9D8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E09C8582-908D-4DB7-A5AB-3C718D7CDDFE}
+	EndGlobalSection
+EndGlobal
