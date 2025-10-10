@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JarvisAlarm.Business")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8b56827a76d3852c6992a07d52a49ad18df4d005")]
 [assembly: System.Reflection.AssemblyProductAttribute("JarvisAlarm.Business")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JarvisAlarm.Business")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

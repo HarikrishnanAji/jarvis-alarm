@@ -1,0 +1,11 @@
+using System;
+
+namespace JarvisAlarm.Data.Data.Models;
+
+public class JwtSettings
+{
+    public string Key { get; set; }
+    public string Issuer { get; set; }
+    public string Audience { get; set; }
+    public int ExpiryTime { get; set; }
+}

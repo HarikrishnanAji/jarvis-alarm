@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "VQjgoT5fvBzdVgO+h6uz31BKlF7dSDXkltcTG5ayEi8=",
+  "Source": "JarvisAlarm.API",
+  "BasePath": "_content/JarvisAlarm.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

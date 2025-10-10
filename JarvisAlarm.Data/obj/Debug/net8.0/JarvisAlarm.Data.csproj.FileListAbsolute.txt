@@ -1,0 +1,15 @@
+F:\_projects_\JarvisAlarm\JarvisAlarm.Data\bin\Debug\net8.0\JarvisAlarm.Data.deps.json
+F:\_projects_\JarvisAlarm\JarvisAlarm.Data\bin\Debug\net8.0\JarvisAlarm.Data.runtimeconfig.json
+F:\_projects_\JarvisAlarm\JarvisAlarm.Data\bin\Debug\net8.0\JarvisAlarm.Data.dll
+F:\_projects_\JarvisAlarm\JarvisAlarm.Data\bin\Debug\net8.0\JarvisAlarm.Data.pdb
+F:\_projects_\JarvisAlarm\JarvisAlarm.Data\obj\Debug\net8.0\JarvisAlarm.Data.csproj.AssemblyReference.cache
+F:\_projects_\JarvisAlarm\JarvisAlarm.Data\obj\Debug\net8.0\JarvisAlarm.Data.GeneratedMSBuildEditorConfig.editorconfig
+F:\_projects_\JarvisAlarm\JarvisAlarm.Data\obj\Debug\net8.0\JarvisAlarm.Data.AssemblyInfoInputs.cache
+F:\_projects_\JarvisAlarm\JarvisAlarm.Data\obj\Debug\net8.0\JarvisAlarm.Data.AssemblyInfo.cs
+F:\_projects_\JarvisAlarm\JarvisAlarm.Data\obj\Debug\net8.0\JarvisAlarm.Data.csproj.CoreCompileInputs.cache
+F:\_projects_\JarvisAlarm\JarvisAlarm.Data\obj\Debug\net8.0\JarvisAlarm.Data.sourcelink.json
+F:\_projects_\JarvisAlarm\JarvisAlarm.Data\obj\Debug\net8.0\JarvisAlarm.Data.dll
+F:\_projects_\JarvisAlarm\JarvisAlarm.Data\obj\Debug\net8.0\refint\JarvisAlarm.Data.dll
+F:\_projects_\JarvisAlarm\JarvisAlarm.Data\obj\Debug\net8.0\JarvisAlarm.Data.pdb
+F:\_projects_\JarvisAlarm\JarvisAlarm.Data\obj\Debug\net8.0\JarvisAlarm.Data.genruntimeconfig.cache
+F:\_projects_\JarvisAlarm\JarvisAlarm.Data\obj\Debug\net8.0\ref\JarvisAlarm.Data.dll

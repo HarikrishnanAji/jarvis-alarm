@@ -15,8 +15,10 @@ public class Alarm
     public bool IsRecurring { get; set; }
     public string CronExpr { get; set; }
     [Required]
-    public bool IsActive { get; set; } = true;
+    public bool Active { get; set; } = true;
     public DateTimeOffset Dc { get; set; } 
     public DateTimeOffset Lu { get; set; } 
     public DateTimeOffset? Dd { get; set; } 
+    public short UserId { get; set; }
+    public User Users { get; set; }
 }

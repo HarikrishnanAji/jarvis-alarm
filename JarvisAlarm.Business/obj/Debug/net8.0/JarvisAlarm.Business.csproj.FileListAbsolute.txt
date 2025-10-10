@@ -1,0 +1,16 @@
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\bin\Debug\net8.0\JarvisAlarm.Business.deps.json
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\bin\Debug\net8.0\JarvisAlarm.Business.dll
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\bin\Debug\net8.0\JarvisAlarm.Business.pdb
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\bin\Debug\net8.0\JarvisAlarm.Data.dll
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\bin\Debug\net8.0\JarvisAlarm.Data.pdb
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\obj\Debug\net8.0\JarvisAlarm.Business.csproj.AssemblyReference.cache
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\obj\Debug\net8.0\JarvisAlarm.Business.GeneratedMSBuildEditorConfig.editorconfig
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\obj\Debug\net8.0\JarvisAlarm.Business.AssemblyInfoInputs.cache
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\obj\Debug\net8.0\JarvisAlarm.Business.AssemblyInfo.cs
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\obj\Debug\net8.0\JarvisAlarm.Business.csproj.CoreCompileInputs.cache
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\obj\Debug\net8.0\JarvisAlarm.Business.sourcelink.json
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\obj\Debug\net8.0\JarvisAl.BD2F293A.Up2Date
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\obj\Debug\net8.0\JarvisAlarm.Business.dll
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\obj\Debug\net8.0\refint\JarvisAlarm.Business.dll
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\obj\Debug\net8.0\JarvisAlarm.Business.pdb
+F:\_projects_\JarvisAlarm\JarvisAlarm.Business\obj\Debug\net8.0\ref\JarvisAlarm.Business.dll
